@@ -1,0 +1,10 @@
+C:\Users\aliza\source\repos\CafeApp2\obj\Debug\CafeApp2.csproj.AssemblyReference.cache
+C:\Users\aliza\source\repos\CafeApp2\obj\Debug\CafeApp2.Properties.Resources.resources
+C:\Users\aliza\source\repos\CafeApp2\obj\Debug\CafeApp2.csproj.GenerateResource.cache
+C:\Users\aliza\source\repos\CafeApp2\obj\Debug\CafeApp2.csproj.CoreCompileInputs.cache
+C:\Users\aliza\source\repos\CafeApp2\bin\Debug\CafeApp2.exe.config
+C:\Users\aliza\source\repos\CafeApp2\bin\Debug\CafeApp2.exe
+C:\Users\aliza\source\repos\CafeApp2\bin\Debug\CafeApp2.pdb
+C:\Users\aliza\source\repos\CafeApp2\obj\Debug\CafeApp2.Form1.resources
+C:\Users\aliza\source\repos\CafeApp2\obj\Debug\CafeApp2.exe
+C:\Users\aliza\source\repos\CafeApp2\obj\Debug\CafeApp2.pdb

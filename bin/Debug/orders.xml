@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<ArrayOfOrder xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Order>
+    <Id>1</Id>
+    <Client>Алик </Client>
+    <Dish>Пицца</Dish>
+    <Quantity>2</Quantity>
+    <TableNumber>1</TableNumber>
+    <Total>1400</Total>
+    <Status>Готовится</Status>
+  </Order>
+  <Order>
+    <Id>2</Id>
+    <Client>Макс</Client>
+    <Dish>Десерт</Dish>
+    <Quantity>3</Quantity>
+    <TableNumber>3</TableNumber>
+    <Total>900</Total>
+    <Status>Новый</Status>
+  </Order>
+</ArrayOfOrder>
